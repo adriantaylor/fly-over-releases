@@ -8,7 +8,7 @@ So I got Claude/Opus to make my own. Aside from this small section, everything i
 
 In real life I own a Quantum/582. So this is primarily based on that - the cockpit scans are from that (thanks, JL!), and the "human tweaked" flight characteristics are from that, though it must be said that I don't yet have a licence, so I've not experienced that wide a variety of conditions. 
 
-There is (currently) also a Nynja, based off performance data and some photos, no cockpit scan (yet). This should be considered Work In Progress... or "just a bit of fun".
+There are (currently) also a DeltaJet Stingray, a PeaBee 2 with the Adam wing, a Nynja and an Alto NG, all based off performance data and some photos, no cockpit scans (yet). These should be considered Work In Progress... or "just a bit of fun".
 
 I'm happy to get feedback, questions or suggestions - from the repo name, my name should be obvious, just use surname.firstname at google's email service to get in touch. 
 
