@@ -22,8 +22,9 @@ A **free Pegasus Quantum 15 flexwing simulator for VR**. Train at home, in the c
 
 ▶ **[Watch the video on YouTube](https://youtu.be/aVK_9z0bpgM)**
 
-- **Flight model** developed to be as close to the Quantum as possible, based on data and experience. Choose the Rotax 582 or 912.
-- **A cockpit scanned from a real Quantum**: a yellow 582, LIDAR-scanned, with working gauges and a windscreen as worn as you like (pristine to heavy). The other colours and the 912 use a drawn cockpit.
+- **Flight model** developed to be as close to the Quantum as possible, based on data and experience.
+- **Five aircraft**: the Pegasus Quantum 15, the DeltaJet Stingray (Rotax 912 ULS or BMW R1200), the Flylight PeaBee 2 with the Adam wing, the Skyranger Nynja and the DirectFly Alto NG, each in a choice of colours.
+- **A cockpit from a real Quantum**: modelled from a LIDAR scan and photos of a 582, with working gauges and a windscreen as worn as you like (pristine to heavy).
 - **Real-world scenery**: LIDAR and OS Terrain 50 terrain for all of Great Britain, with trees and hedges. Photo scenery streams as you fly: Google 3D, Google or Bing aerial photos on the LIDAR terrain, or a hybrid.
 - **Hundreds of airfields**: Over Farm (Gloucestershire) is built in; hundreds of grass strips and airfields, including Shobdon, Plaistows, Sywell, Darley Moor and Kemble, come in free regional scenery packs you download in the sim (Menu → Scenery → Scenery packs): South West, South East and East of England, the Midlands, the North of England, South and North Wales, and Southern and Northern Scotland.
 - **General Skills Test**: a full practice test in the Quantum with a talking examiner: a different order every time, an engine failure you aren't warned about, and a debrief at the end (Menu → Exam). For practice only: the marking isn't official.
